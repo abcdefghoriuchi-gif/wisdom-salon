@@ -517,7 +517,10 @@ body.pg-sub .brand{opacity:1;visibility:visible;transform:none}
 .p27cta em{font-style:normal;font-family:var(--en);font-size:30px;width:58px;height:58px;border:1px solid rgba(255,255,255,.6);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;transition:transform .45s var(--ease)}
 .p27cta:hover em{transform:translateX(6px)}
 .p27 .btn{border-color:rgba(255,255,255,.5);color:#fff;justify-content:center}
+.p27 .btn.btn-off,.p27 .btn.btn-off:hover{background:rgba(215,213,206,.16);border-color:rgba(215,213,206,.32);color:#c9c7bf;opacity:.85;cursor:default}
+.p27 .btn.btn-off:before{display:none}
 .p27n{margin-top:22px}
+.p27-closed{font-size:13.5px;color:#e4e0d4;line-height:1.85;border-left:2px solid rgba(216,192,138,.45);padding:2px 0 2px 14px;text-wrap:balance}
 .ftnav .ext27 a{color:var(--aul)}
 @media (max-width:860px){
  .aims{grid-template-columns:1fr;gap:26px}
@@ -649,8 +652,9 @@ a.pfly:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(35,64,46,.14
 </dl>
 <div class="p27" data-r>
 <a class="p27cta" href="/2027/"><span class="p27t"><small><span class="nw">Program</span> <span class="nw">2027</span> — <span class="nw">Details</span></small><b><span class="nw">2027年度</span><wbr>プログラムの<wbr>詳細を見る</b><span class="p27d">各回の<wbr>テーマ・<wbr>登壇者・<wbr>会場・<wbr>お申込みの<wbr>流れを<wbr>掲載しています。</span></span><em aria-hidden="true">→</em></a>
-<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfeHhWOcjQV-lI8y2CLMi92-d4NvmMwMEVjtmQpAA5Td-vIRw/viewform" target="_blank" rel="noopener"><span class="bt">参加申込みフォーム</span> <span class="ar">→</span></a>
+<span class="btn btn-off" aria-disabled="true"><span class="bt">受付停止中</span></span>
 </div>
+<p class="p27n p27-closed" data-r><span class="nw">おかげさまで</span><wbr><span class="nw">定員に達したため、</span><wbr><span class="nw">現在お申し込みの</span><wbr><span class="nw">受付を</span><wbr><span class="nw">停止しております。</span></p>
 </div></section>
 <section class="sec" id="books"><div class="wrap">
 <div class="sh" data-r><span class="sno" aria-hidden="true"><span class="nw">04</span></span><div class="sht"><p class="en">Books</p><h2>参考図書</h2></div></div>
